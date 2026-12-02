@@ -1,0 +1,2 @@
+rootProject.name = "FreeLLMAPI-Local"
+include(":app")
